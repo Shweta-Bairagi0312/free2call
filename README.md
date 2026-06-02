@@ -1,4 +1,4 @@
-# VC2 - Video Conferencing Platform
+# Video Conferencing Platform
 
 ## Introduction
 
