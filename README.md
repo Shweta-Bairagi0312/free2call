@@ -6,7 +6,7 @@ VC2 is a full-stack video conferencing application developed to facilitate virtu
 
 ---
 
-## Features
+## Features 🚀
 
 * User Registration and Login
 * Authentication Management
@@ -19,7 +19,7 @@ VC2 is a full-stack video conferencing application developed to facilitate virtu
 
 ---
 
-## Technology Stack
+## Technology Stack 🛠️
 
 ### Frontend
 
@@ -44,7 +44,7 @@ VC2 is a full-stack video conferencing application developed to facilitate virtu
 
 ---
 
-## Project Structure
+## Project Structure 📂
 
 ```text
 VC2/
@@ -71,7 +71,7 @@ VC2/
 
 ---
 
-## Installation
+## Installation ⚙️
 
 ### Clone the Repository
 
@@ -96,7 +96,7 @@ npm install
 
 ---
 
-## Running the Application
+## Running the Application ▶️
 
 ### Start the Backend Server
 
@@ -120,7 +120,7 @@ http://localhost:3000
 
 ---
 
-## Application Pages
+## Application Pages 🖥️
 
 * Landing Page
 * Authentication Page
@@ -129,7 +129,7 @@ http://localhost:3000
 
 ---
 
-## Future Enhancements
+## Future Enhancements 🔮
 
 * Screen Sharing
 * Meeting Recording
@@ -140,21 +140,7 @@ http://localhost:3000
 
 ---
 
-## Learning Outcomes
-
-This project strengthened practical knowledge of:
-
-* Full-Stack Web Development
-* React Routing
-* Authentication and Authorization
-* Context API
-* REST API Development
-* Project Structure and Scalability
-* Git and GitHub Workflow
-
----
-
-## Author
+## Author 👩‍💻
 
 **Shweta Bairagi**
 B.Tech CSE (Education Technology)
@@ -162,6 +148,4 @@ VIT Bhopal University
 
 ---
 
-## License
 
-This project is intended for educational and learning purposes.
